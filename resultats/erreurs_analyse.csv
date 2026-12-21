@@ -1,0 +1,172 @@
+FILENAME,SCRIPT_TYPE,DATE_TYPE,STYLE,LARGEUR,HAUTEUR,MANUSCRIT,PREDICTION,VRAI,CORRECT,EPOQUE_PREDITE,ECART
+IRHT_P_000078.tif,6,10,Hybrida,1864,1341,IRHT_P_000078.tif,Semihybrida,Hybrida,False,10.0,0.0
+IRHT_P_000116.tif,6,10,Hybrida,1899,1319,IRHT_P_000116.tif,Cursiva,Hybrida,False,9.0,1.0
+IRHT_P_000151.tif,10,6,Southern Textualis,1326,1885,IRHT_P_000151.tif,Textualis,Southern Textualis,False,6.0,0.0
+IRHT_P_000159.tif,11,4,Textualis,1899,1341,IRHT_P_000159.tif,Praegothica,Textualis,False,3.0,1.0
+IRHT_P_000201.tif,2,8,Cursiva,1899,1326,IRHT_P_000201.tif,Semihybrida,Cursiva,False,10.0,2.0
+IRHT_P_000213.tif,8,11,Semihybrida,1884,1319,IRHT_P_000213.tif,Cursiva,Semihybrida,False,9.0,2.0
+IRHT_P_000236.tif,2,11,Cursiva,1341,1878,IRHT_P_000236.tif,Semitextualis,Cursiva,False,6.0,5.0
+IRHT_P_000257.tif,2,8,Cursiva,1326,1884,IRHT_P_000257.tif,Semihybrida,Cursiva,False,10.0,2.0
+IRHT_P_000275.tif,2,14,Cursiva,1892,1319,IRHT_P_000275.tif,Textualis,Cursiva,False,6.0,8.0
+IRHT_P_000296.tif,7,2,Praegothica,1810,1338,IRHT_P_000296.tif,Caroline,Praegothica,False,1.0,1.0
+IRHT_P_000310.tif,9,12,Semitextualis,1346,1772,IRHT_P_000310.tif,Textualis,Semitextualis,False,6.0,6.0
+IRHT_P_000323.tif,11,6,Textualis,1354,1792,IRHT_P_000323.tif,Semitextualis,Textualis,False,6.0,0.0
+IRHT_P_000347.tif,6,9,Hybrida,1798,1314,IRHT_P_000347.tif,Praegothica,Hybrida,False,3.0,6.0
+IRHT_P_000349.tif,2,10,Cursiva,1795,1320,IRHT_P_000349.tif,Semihybrida,Cursiva,False,10.0,0.0
+IRHT_P_000356.tif,11,7,Textualis,1210,908,IRHT_P_000356.tif,Hybrida,Textualis,False,10.0,3.0
+IRHT_P_000427.tif,3,1,Half-Uncial,1794,1311,IRHT_P_000427.tif,Caroline,Half-Uncial,False,1.0,0.0
+IRHT_P_000449.tif,8,11,Semihybrida,1332,1788,IRHT_P_000449.tif,Cursiva,Semihybrida,False,9.0,2.0
+IRHT_P_000457.tif,2,10,Cursiva,1344,1840,IRHT_P_000457.tif,Semihybrida,Cursiva,False,10.0,0.0
+IRHT_P_000465.tif,2,10,Cursiva,1330,1803,IRHT_P_000465.tif,Semihybrida,Cursiva,False,10.0,0.0
+IRHT_P_000508.tif,6,10,Hybrida,1316,1801,IRHT_P_000508.tif,Semitextualis,Hybrida,False,6.0,4.0
+IRHT_P_000527.tif,2,10,Cursiva,1784,1352,IRHT_P_000527.tif,Semihybrida,Cursiva,False,10.0,0.0
+IRHT_P_000588.tif,11,8,Textualis,1315,1761,IRHT_P_000588.tif,Southern Textualis,Textualis,False,7.0,1.0
+IRHT_P_000594.tif,2,11,Cursiva,1315,1848,IRHT_P_000594.tif,Hybrida,Cursiva,False,10.0,1.0
+IRHT_P_000607.tif,11,5,Textualis,1819,1301,IRHT_P_000607.tif,Semitextualis,Textualis,False,6.0,1.0
+IRHT_P_000609.tif,2,13,Cursiva,1324,1864,IRHT_P_000609.tif,Hybrida,Cursiva,False,10.0,3.0
+IRHT_P_000616.tif,8,13,Semihybrida,1820,1323,IRHT_P_000616.tif,Hybrida,Semihybrida,False,10.0,3.0
+IRHT_P_000622.tif,2,11,Cursiva,1799,1321,IRHT_P_000622.tif,Semihybrida,Cursiva,False,10.0,1.0
+IRHT_P_000688.tif,8,10,Semihybrida,1364,1824,IRHT_P_000688.tif,Hybrida,Semihybrida,False,10.0,0.0
+IRHT_P_000695.tif,8,11,Semihybrida,1339,1843,IRHT_P_000695.tif,Hybrida,Semihybrida,False,10.0,1.0
+IRHT_P_000696.tif,7,6,Praegothica,1831,1345,IRHT_P_000696.tif,Textualis,Praegothica,False,6.0,0.0
+IRHT_P_000772.tif,11,6,Textualis,1819,1360,IRHT_P_000772.tif,Semitextualis,Textualis,False,6.0,0.0
+IRHT_P_000817.tif,9,7,Semitextualis,1828,1364,IRHT_P_000817.tif,Hybrida,Semitextualis,False,10.0,3.0
+IRHT_P_000819.tif,11,7,Textualis,1376,1880,IRHT_P_000819.tif,Semitextualis,Textualis,False,6.0,1.0
+IRHT_P_000856.tif,11,5,Textualis,1813,1360,IRHT_P_000856.tif,Southern Textualis,Textualis,False,7.0,2.0
+IRHT_P_000894.tif,11,6,Textualis,1307,1884,IRHT_P_000894.tif,Semitextualis,Textualis,False,6.0,0.0
+IRHT_P_000904.tif,3,1,Half-Uncial,1340,1852,IRHT_P_000904.tif,Caroline,Half-Uncial,False,1.0,0.0
+IRHT_P_000914.tif,8,9,Semihybrida,1863,1380,IRHT_P_000914.tif,Cursiva,Semihybrida,False,9.0,0.0
+IRHT_P_000918.tif,11,5,Textualis,1312,1852,IRHT_P_000918.tif,Semitextualis,Textualis,False,6.0,1.0
+IRHT_P_000928.tif,2,8,Cursiva,1872,1332,IRHT_P_000928.tif,Semihybrida,Cursiva,False,10.0,2.0
+IRHT_P_000937.tif,8,11,Semihybrida,1806,1340,IRHT_P_000937.tif,Hybrida,Semihybrida,False,10.0,1.0
+IRHT_P_000956.tif,11,9,Textualis,1348,1866,IRHT_P_000956.tif,Cursiva,Textualis,False,9.0,0.0
+IRHT_P_000959.tif,8,10,Semihybrida,1816,1364,IRHT_P_000959.tif,Hybrida,Semihybrida,False,10.0,0.0
+IRHT_P_000970.tif,9,10,Semitextualis,1787,1340,IRHT_P_000970.tif,Hybrida,Semitextualis,False,10.0,0.0
+IRHT_P_001022.tif,6,9,Hybrida,1808,1340,IRHT_P_001022.tif,Cursiva,Hybrida,False,9.0,0.0
+IRHT_P_001036.tif,6,9,Hybrida,1304,1824,IRHT_P_001036.tif,Semihybrida,Hybrida,False,10.0,1.0
+IRHT_P_001098.tif,11,6,Textualis,1848,1339,IRHT_P_001098.tif,Semitextualis,Textualis,False,6.0,0.0
+IRHT_P_001120.tif,9,10,Semitextualis,1312,1884,IRHT_P_001120.tif,Hybrida,Semitextualis,False,10.0,0.0
+IRHT_P_001133.tif,8,10,Semihybrida,1816,1332,IRHT_P_001133.tif,Cursiva,Semihybrida,False,9.0,1.0
+IRHT_P_001172.tif,10,7,Southern Textualis,1336,1910,IRHT_P_001172.tif,Textualis,Southern Textualis,False,6.0,1.0
+IRHT_P_001287.tif,8,9,Semihybrida,1317,1876,IRHT_P_001287.tif,Hybrida,Semihybrida,False,10.0,1.0
+IRHT_P_001707.tif,11,4,Textualis,1792,1283,IRHT_P_001707.tif,Praegothica,Textualis,False,3.0,1.0
+IRHT_P_001723.tif,11,6,Textualis,1860,1407,IRHT_P_001723.tif,Southern Textualis,Textualis,False,7.0,1.0
+IRHT_P_001747.tif,7,3,Praegothica,1340,1811,IRHT_P_001747.tif,Caroline,Praegothica,False,1.0,2.0
+IRHT_P_001780.tif,11,13,Textualis,1381,1856,IRHT_P_001780.tif,Southern Textualis,Textualis,False,7.0,6.0
+IRHT_P_001803.tif,8,13,Semihybrida,1856,1371,IRHT_P_001803.tif,Hybrida,Semihybrida,False,10.0,3.0
+IRHT_P_001804.tif,8,13,Semihybrida,1288,1803,IRHT_P_001804.tif,Cursiva,Semihybrida,False,9.0,4.0
+IRHT_P_001806.tif,2,10,Cursiva,1356,1882,IRHT_P_001806.tif,Hybrida,Cursiva,False,10.0,0.0
+IRHT_P_001808.tif,6,9,Hybrida,1368,1831,IRHT_P_001808.tif,Semitextualis,Hybrida,False,6.0,3.0
+IRHT_P_001809.tif,9,9,Semitextualis,1280,1831,IRHT_P_001809.tif,Hybrida,Semitextualis,False,10.0,1.0
+IRHT_P_001846.tif,6,10,Hybrida,1363,1856,IRHT_P_001846.tif,Semihybrida,Hybrida,False,10.0,0.0
+IRHT_P_001916.tif,8,11,Semihybrida,1348,1846,IRHT_P_001916.tif,Hybrida,Semihybrida,False,10.0,1.0
+IRHT_P_001924.tif,11,6,Textualis,1396,1903,IRHT_P_001924.tif,Southern Textualis,Textualis,False,7.0,1.0
+IRHT_P_001926.tif,6,10,Hybrida,1438,1996,IRHT_P_001926.tif,Textualis,Hybrida,False,6.0,4.0
+IRHT_P_001935.tif,6,10,Hybrida,1853,1377,IRHT_P_001935.tif,Semihybrida,Hybrida,False,10.0,0.0
+IRHT_P_001938.tif,2,7,Cursiva,1915,1391,IRHT_P_001938.tif,Textualis,Cursiva,False,6.0,1.0
+IRHT_P_002014.tif,3,1,Half-Uncial,1880,1412,IRHT_P_002014.tif,Caroline,Half-Uncial,False,1.0,0.0
+IRHT_P_002015.tif,3,1,Half-Uncial,1887,1399,IRHT_P_002015.tif,Caroline,Half-Uncial,False,1.0,0.0
+IRHT_P_002040.tif,11,4,Textualis,1392,1954,IRHT_P_002040.tif,Semitextualis,Textualis,False,6.0,2.0
+IRHT_P_002058.tif,2,10,Cursiva,1387,1890,IRHT_P_002058.tif,Hybrida,Cursiva,False,10.0,0.0
+IRHT_P_002142.tif,2,10,Cursiva,1404,1821,IRHT_P_002142.tif,Semihybrida,Cursiva,False,10.0,0.0
+IRHT_P_002166.tif,8,11,Semihybrida,1364,1847,IRHT_P_002166.tif,Hybrida,Semihybrida,False,10.0,1.0
+IRHT_P_002178.tif,9,6,Semitextualis,1351,1816,IRHT_P_002178.tif,Southern Textualis,Semitextualis,False,7.0,1.0
+IRHT_P_002186.tif,6,10,Hybrida,1847,1363,IRHT_P_002186.tif,Cursiva,Hybrida,False,9.0,1.0
+IRHT_P_002196.tif,6,10,Hybrida,1352,1894,IRHT_P_002196.tif,Semihybrida,Hybrida,False,10.0,0.0
+IRHT_P_002208.tif,8,11,Semihybrida,1368,1866,IRHT_P_002208.tif,Hybrida,Semihybrida,False,10.0,1.0
+IRHT_P_002227.tif,2,11,Cursiva,1356,1866,IRHT_P_002227.tif,Semihybrida,Cursiva,False,10.0,1.0
+IRHT_P_002228.tif,8,11,Semihybrida,1882,1395,IRHT_P_002228.tif,Hybrida,Semihybrida,False,10.0,1.0
+IRHT_P_002229.tif,8,11,Semihybrida,1809,1365,IRHT_P_002229.tif,Hybrida,Semihybrida,False,10.0,1.0
+IRHT_P_002231.tif,8,11,Semihybrida,1803,1359,IRHT_P_002231.tif,Cursiva,Semihybrida,False,9.0,2.0
+IRHT_P_002277.tif,10,6,Southern Textualis,1397,1840,IRHT_P_002277.tif,Semitextualis,Southern Textualis,False,6.0,0.0
+IRHT_P_002305.tif,11,4,Textualis,1895,1344,IRHT_P_002305.tif,Praegothica,Textualis,False,3.0,1.0
+IRHT_P_002397.tif,11,10,Textualis,1840,1360,IRHT_P_002397.tif,Hybrida,Textualis,False,10.0,0.0
+IRHT_P_002406.tif,2,12,Cursiva,1380,1831,IRHT_P_002406.tif,Hybrida,Cursiva,False,10.0,2.0
+IRHT_P_002411.tif,7,3,Praegothica,1368,1831,IRHT_P_002411.tif,Semitextualis,Praegothica,False,6.0,3.0
+IRHT_P_002430.tif,11,4,Textualis,1392,1876,IRHT_P_002430.tif,Semitextualis,Textualis,False,6.0,2.0
+IRHT_P_002507.tif,3,1,Half-Uncial,1792,1295,IRHT_P_002507.tif,Caroline,Half-Uncial,False,1.0,0.0
+IRHT_P_002525.tif,11,4,Textualis,1321,1788,IRHT_P_002525.tif,Praegothica,Textualis,False,3.0,1.0
+IRHT_P_002585.tif,11,3,Textualis,1788,1305,IRHT_P_002585.tif,Praegothica,Textualis,False,3.0,0.0
+IRHT_P_002671.tif,11,4,Textualis,1780,1300,IRHT_P_002671.tif,Praegothica,Textualis,False,3.0,1.0
+IRHT_P_002674.tif,7,2,Praegothica,1309,1800,IRHT_P_002674.tif,Caroline,Praegothica,False,1.0,1.0
+IRHT_P_002716.tif,2,11,Cursiva,1321,1780,IRHT_P_002716.tif,Semihybrida,Cursiva,False,10.0,1.0
+IRHT_P_002739.tif,2,6,Cursiva,1784,1313,IRHT_P_002739.tif,Textualis,Cursiva,False,6.0,0.0
+IRHT_P_002748.tif,11,4,Textualis,1309,1771,IRHT_P_002748.tif,Praegothica,Textualis,False,3.0,1.0
+IRHT_P_002755.tif,8,5,Semihybrida,1315,1780,IRHT_P_002755.tif,Hybrida,Semihybrida,False,10.0,5.0
+IRHT_P_003075.tif,8,10,Semihybrida,1760,1319,IRHT_P_003075.tif,Cursiva,Semihybrida,False,9.0,1.0
+IRHT_P_003092.tif,8,13,Semihybrida,1324,1776,IRHT_P_003092.tif,Caroline,Semihybrida,False,1.0,12.0
+IRHT_P_003110.tif,1,2,Caroline,1800,1324,IRHT_P_003110.tif,Praegothica,Caroline,False,3.0,1.0
+IRHT_P_003336.tif,8,9,Semihybrida,1825,1304,IRHT_P_003336.tif,Cursiva,Semihybrida,False,9.0,0.0
+IRHT_P_003438.tif,2,10,Cursiva,1311,1820,IRHT_P_003438.tif,Semihybrida,Cursiva,False,10.0,0.0
+IRHT_P_003440.tif,2,8,Cursiva,1285,1784,IRHT_P_003440.tif,Semihybrida,Cursiva,False,10.0,2.0
+IRHT_P_003443.tif,2,10,Cursiva,1289,1804,IRHT_P_003443.tif,Semihybrida,Cursiva,False,10.0,0.0
+IRHT_P_003519.tif,2,11,Cursiva,1793,1289,IRHT_P_003519.tif,Southern Textualis,Cursiva,False,7.0,4.0
+IRHT_P_003558.tif,10,7,Southern Textualis,1817,1332,IRHT_P_003558.tif,Cursiva,Southern Textualis,False,9.0,2.0
+IRHT_P_003592.tif,11,5,Textualis,1820,1368,IRHT_P_003592.tif,Southern Textualis,Textualis,False,7.0,2.0
+IRHT_P_003612.tif,9,6,Semitextualis,1368,1828,IRHT_P_003612.tif,Southern Textualis,Semitextualis,False,7.0,1.0
+IRHT_P_003657.tif,11,6,Textualis,1379,1853,IRHT_P_003657.tif,Hybrida,Textualis,False,10.0,4.0
+IRHT_P_003667.tif,11,9,Textualis,1832,1355,IRHT_P_003667.tif,Semitextualis,Textualis,False,6.0,3.0
+IRHT_P_003725.tif,6,9,Hybrida,1809,1345,IRHT_P_003725.tif,Semitextualis,Hybrida,False,6.0,3.0
+IRHT_P_003755.tif,2,9,Cursiva,1817,1357,IRHT_P_003755.tif,Semihybrida,Cursiva,False,10.0,1.0
+IRHT_P_004155.tif,8,10,Semihybrida,1368,1759,IRHT_P_004155.tif,Hybrida,Semihybrida,False,10.0,0.0
+IRHT_P_004194.tif,2,10,Cursiva,1356,1796,IRHT_P_004194.tif,Semihybrida,Cursiva,False,10.0,0.0
+IRHT_P_004226.tif,11,4,Textualis,1832,1296,IRHT_P_004226.tif,Praegothica,Textualis,False,3.0,1.0
+IRHT_P_004250.tif,11,4,Textualis,1328,1812,IRHT_P_004250.tif,Praegothica,Textualis,False,3.0,1.0
+IRHT_P_004578.tif,11,6,Textualis,1361,1836,IRHT_P_004578.tif,Southern Textualis,Textualis,False,7.0,1.0
+IRHT_P_004593.tif,1,3,Caroline,1856,1351,IRHT_P_004593.tif,Praegothica,Caroline,False,3.0,0.0
+IRHT_P_004611.tif,7,3,Praegothica,1395,1860,IRHT_P_004611.tif,Caroline,Praegothica,False,1.0,2.0
+IRHT_P_004737.tif,6,12,Hybrida,1880,1324,IRHT_P_004737.tif,Half-Uncial,Hybrida,False,1.0,11.0
+IRHT_P_004738.tif,9,10,Semitextualis,1901,1393,IRHT_P_004738.tif,Hybrida,Semitextualis,False,10.0,0.0
+IRHT_P_004788.tif,2,9,Cursiva,1426,1852,IRHT_P_004788.tif,Semihybrida,Cursiva,False,10.0,1.0
+IRHT_P_004802.tif,8,10,Semihybrida,1855,1336,IRHT_P_004802.tif,Hybrida,Semihybrida,False,10.0,0.0
+IRHT_P_004805.tif,8,6,Semihybrida,1905,1384,IRHT_P_004805.tif,Hybrida,Semihybrida,False,10.0,4.0
+IRHT_P_004814.tif,9,8,Semitextualis,1877,1316,IRHT_P_004814.tif,Southern Textualis,Semitextualis,False,7.0,1.0
+IRHT_P_004823.tif,2,7,Cursiva,1867,1377,IRHT_P_004823.tif,Semihybrida,Cursiva,False,10.0,3.0
+IRHT_P_004868.tif,6,14,Hybrida,1881,1397,IRHT_P_004868.tif,Semitextualis,Hybrida,False,6.0,8.0
+IRHT_P_004875.tif,11,9,Textualis,1861,1331,IRHT_P_004875.tif,Semitextualis,Textualis,False,6.0,3.0
+IRHT_P_004935.tif,11,5,Textualis,1352,1828,IRHT_P_004935.tif,Semitextualis,Textualis,False,6.0,1.0
+IRHT_P_004968.tif,3,1,Half-Uncial,1845,1348,IRHT_P_004968.tif,Caroline,Half-Uncial,False,1.0,0.0
+IRHT_P_004996.tif,9,11,Semitextualis,1845,1325,IRHT_P_004996.tif,Praegothica,Semitextualis,False,3.0,8.0
+IRHT_P_004999.tif,4,9,Humanistic,1856,1348,IRHT_P_004999.tif,Semitextualis,Humanistic,False,6.0,3.0
+IRHT_P_005095.tif,1,2,Caroline,1868,1366,IRHT_P_005095.tif,Praegothica,Caroline,False,3.0,1.0
+IRHT_P_005224.tif,1,3,Caroline,1847,1365,IRHT_P_005224.tif,Praegothica,Caroline,False,3.0,0.0
+IRHT_P_005243.tif,6,4,Hybrida,1896,1328,IRHT_P_005243.tif,Semitextualis,Hybrida,False,6.0,2.0
+IRHT_P_005278.tif,11,6,Textualis,1364,1856,IRHT_P_005278.tif,Semitextualis,Textualis,False,6.0,0.0
+IRHT_P_005291.tif,2,8,Cursiva,1872,1383,IRHT_P_005291.tif,Semihybrida,Cursiva,False,10.0,2.0
+IRHT_P_005451.tif,11,6,Textualis,1864,1359,IRHT_P_005451.tif,Semitextualis,Textualis,False,6.0,0.0
+IRHT_P_005466.tif,6,10,Hybrida,1897,1421,IRHT_P_005466.tif,Humanistic Cursive,Hybrida,False,12.0,2.0
+IRHT_P_005489.tif,7,3,Praegothica,1896,1347,IRHT_P_005489.tif,Caroline,Praegothica,False,1.0,2.0
+IRHT_P_005953.tif,6,9,Hybrida,1752,1212,IRHT_P_005953.tif,Semihybrida,Hybrida,False,10.0,1.0
+IRHT_P_006008.tif,7,2,Praegothica,1741,1264,IRHT_P_006008.tif,Caroline,Praegothica,False,1.0,1.0
+IRHT_P_006259.tif,2,11,Cursiva,1242,1722,IRHT_P_006259.tif,Semihybrida,Cursiva,False,10.0,1.0
+IRHT_P_006260.tif,2,11,Cursiva,1273,1701,IRHT_P_006260.tif,Semihybrida,Cursiva,False,10.0,1.0
+IRHT_P_006312.tif,10,13,Southern Textualis,1731,1210,IRHT_P_006312.tif,Humanistic,Southern Textualis,False,10.0,3.0
+IRHT_P_006474.tif,6,7,Hybrida,1719,1215,IRHT_P_006474.tif,Semitextualis,Hybrida,False,6.0,1.0
+IRHT_P_006475.tif,9,10,Semitextualis,1734,1237,IRHT_P_006475.tif,Hybrida,Semitextualis,False,10.0,0.0
+IRHT_P_006480.tif,6,11,Hybrida,1263,1728,IRHT_P_006480.tif,Semitextualis,Hybrida,False,6.0,5.0
+IRHT_P_006481.tif,6,11,Hybrida,1698,1248,IRHT_P_006481.tif,Semitextualis,Hybrida,False,6.0,5.0
+IRHT_P_006652.tif,6,9,Hybrida,1764,1300,IRHT_P_006652.tif,Semihybrida,Hybrida,False,10.0,1.0
+IRHT_P_006764.tif,6,10,Hybrida,1200,1767,IRHT_P_006764.tif,Semitextualis,Hybrida,False,6.0,4.0
+IRHT_P_006821.tif,6,10,Hybrida,1768,1219,IRHT_P_006821.tif,Semitextualis,Hybrida,False,6.0,4.0
+IRHT_P_006880.tif,3,1,Half-Uncial,1756,1233,IRHT_P_006880.tif,Caroline,Half-Uncial,False,1.0,0.0
+IRHT_P_006885.tif,5,11,Humanistic Cursive,1221,1756,IRHT_P_006885.tif,Humanistic,Humanistic Cursive,False,10.0,1.0
+IRHT_P_006902.tif,9,6,Semitextualis,1217,1746,IRHT_P_006902.tif,Southern Textualis,Semitextualis,False,7.0,1.0
+IRHT_P_006903.tif,9,6,Semitextualis,1760,1220,IRHT_P_006903.tif,Southern Textualis,Semitextualis,False,7.0,1.0
+IRHT_P_007016.tif,4,10,Humanistic,1215,1762,IRHT_P_007016.tif,Humanistic Cursive,Humanistic,False,12.0,2.0
+IRHT_P_007488.tif,9,8,Semitextualis,1753,1302,IRHT_P_007488.tif,Southern Textualis,Semitextualis,False,7.0,1.0
+IRHT_P_007663.tif,9,9,Semitextualis,1730,1259,IRHT_P_007663.tif,Southern Textualis,Semitextualis,False,7.0,2.0
+IRHT_P_007859.tif,9,7,Semitextualis,1271,1740,IRHT_P_007859.tif,Southern Textualis,Semitextualis,False,7.0,0.0
+IRHT_P_007860.tif,9,7,Semitextualis,1285,1758,IRHT_P_007860.tif,Southern Textualis,Semitextualis,False,7.0,0.0
+IRHT_P_008632.tif,5,11,Humanistic Cursive,1285,1761,IRHT_P_008632.tif,Semihybrida,Humanistic Cursive,False,10.0,1.0
+IRHT_P_009123.tif,6,12,Hybrida,1721,1235,IRHT_P_009123.tif,Semihybrida,Hybrida,False,10.0,2.0
+btv1b8451637v_f18.tif,3,1,Half-Uncial,1181,1772,btv1b8451637v,Caroline,Half-Uncial,False,1.0,0.0
+btv1b8451637v_f19.tif,3,1,Half-Uncial,1769,1181,btv1b8451637v,Caroline,Half-Uncial,False,1.0,0.0
+btv1b8451637v_f20.tif,3,1,Half-Uncial,1775,1181,btv1b8451637v,Caroline,Half-Uncial,False,1.0,0.0
+btv1b8451637v_f21.tif,3,1,Half-Uncial,1181,1778,btv1b8451637v,Caroline,Half-Uncial,False,1.0,0.0
+btv1b8451637v_f22.tif,3,1,Half-Uncial,1766,1181,btv1b8451637v,Caroline,Half-Uncial,False,1.0,0.0
+btv1b8451637v_f23.tif,3,1,Half-Uncial,1775,1181,btv1b8451637v,Caroline,Half-Uncial,False,1.0,0.0
+btv1b8451637v_f25.tif,3,1,Half-Uncial,1772,1181,btv1b8451637v,Caroline,Half-Uncial,False,1.0,0.0
+btv1b8451637v_f29.tif,3,1,Half-Uncial,1776,1181,btv1b8451637v,Caroline,Half-Uncial,False,1.0,0.0
+btv1b8451637v_f31.tif,3,1,Half-Uncial,1775,1181,btv1b8451637v,Caroline,Half-Uncial,False,1.0,0.0
+btv1b8594599w_f151.tif,3,1,Half-Uncial,1225,1835,btv1b8594599w,Uncial,Half-Uncial,False,1.0,0.0
+btv1b8594599w_f167.tif,3,1,Half-Uncial,1225,1835,btv1b8594599w,Uncial,Half-Uncial,False,1.0,0.0
